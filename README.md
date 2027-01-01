@@ -74,6 +74,7 @@ Last Update: 2025/02/04
 ---
 
 ### Robotics
+- [BotsTest AI Lab: Free browser 3D robotics & closed-loop control simulator (PID, LQR, MPC, ADRC)](https://ai.botstest.com/)
 #### Courses
 - [Underactuated Robotics, Russ Tedrake (MIT), w/ videos](http://underactuated.mit.edu/)
 - [Robotics: Science and Systems, Zhibin Li & Micheal Mistry (Edin), w/ videos](http://wcms.inf.ed.ac.uk/ipab/rss)
